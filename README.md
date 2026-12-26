@@ -38,7 +38,19 @@
 
 ---
 
-## 🎬 Trailers & 4K Playthroughs · 宣传视频与 4K 实况
+## 🎬 Official Trailers · 官方宣传片
+
+### English Official Teaser (Spoiler-Free · 33s)
+
+https://github.com/user-attachments/assets/a35029e5-4938-47c7-8e14-404d3f1bde7e
+
+### 中文正式宣传 PV（无剧透 · 31s）
+
+https://github.com/user-attachments/assets/8b2ba9e4-1dd4-43a3-90e2-67a8ed0e9108
+
+> 📦 **1080p60 HD Downloads / 高清原片下载**（[Release `v1.0-presskit`](https://github.com/Dymira/ItAlwaysRains/releases/tag/v1.0-presskit)）：[English Teaser 1080p60 (`49 MB`)](https://github.com/Dymira/ItAlwaysRains/releases/download/v1.0-presskit/ItAlwaysRains_X_Teaser_1080p60.mp4) · [中文正式 PV 1080p60 (`46 MB`)](https://github.com/Dymira/ItAlwaysRains/releases/download/v1.0-presskit/ItAlwaysRains_Bilibili_PV_1080p60.mp4)
+
+### 4K 60fps Full Playthroughs · 4K 完整实况
 
 <table>
   <tr>
@@ -62,8 +74,6 @@
     </td>
   </tr>
 </table>
-
-> 📦 **HD Trailers & Press Kit / 高清宣传片下载**：可在 [GitHub Releases](https://github.com/Dymira/ItAlwaysRains/releases) 获取 1080p60 中英文正式无剧透宣传 PV。
 
 ---
 
